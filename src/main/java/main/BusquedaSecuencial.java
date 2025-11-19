@@ -9,7 +9,7 @@ public class BusquedaSecuencial {
     public static int busquedaSecuencial(int[] arreglo, int elemento, boolean mostrarPasos) {
         if (mostrarPasos) {
             System.out.println("\nBuscando el elemento: " + elemento);
-            System.out.println("Iniciando búsqueda secuencial...\n");
+            System.out.println("Iniciando Busqueda secuencial...\n");
         }
         
         for (int i = 0; i < arreglo.length; i++) {
@@ -56,19 +56,19 @@ public class BusquedaSecuencial {
         System.out.println("\n");
         System.out.println("--------------------------------------------------------");
         
-        // Caso 1: Buscar un elemento que existe (mostrando pasos)
+        // Caso 1: Buscar un elemento que existe
         int elemento1 = 23;
         System.out.println("\n>>> EJEMPLO 1: Buscando elemento que EXISTE <<<");
         busquedaSecuencial(numeros, elemento1, true);
         System.out.println("\n--------------------------------------------------------");
         
-        // Caso 2: Buscar un elemento que no existe (mostrando pasos)
+        // Caso 2: Buscar un elemento que no existe
         int elemento2 = 99;
         System.out.println("\n>>> EJEMPLO 2: Buscando elemento que NO EXISTE <<<");
         busquedaSecuencial(numeros, elemento2, true);
         System.out.println("\n--------------------------------------------------------");
         
-        // Caso 3: Buscar otro elemento que existe (mostrando pasos)
+        // Caso 3: Buscar otro elemento que existe
         int elemento3 = 7;
         System.out.println("\n>>> EJEMPLO 3: Buscando otro elemento que EXISTE <<<");
         busquedaSecuencial(numeros, elemento3, true);
