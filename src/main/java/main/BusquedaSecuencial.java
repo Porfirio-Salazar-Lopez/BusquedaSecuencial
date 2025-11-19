@@ -17,7 +17,7 @@ public class BusquedaSecuencial {
                 System.out.println("Paso " + (i + 1) + ":");
                 System.out.println("  - Revisando indice [" + i + "]");
                 System.out.println("  - Valor en posicion [" + i + "]: " + arreglo[i]);
-                System.out.print("  - Comparacion: " + arreglo[i] + " -- " + elemento + "? ");
+                System.out.print("  - Comparacion: " + arreglo[i] + " == " + elemento + "? ");
             }
             
             if (arreglo[i] == elemento) {
